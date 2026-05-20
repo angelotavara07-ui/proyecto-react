@@ -2,13 +2,13 @@ import logo from '../assets/logo.png';
 
 const Navbar = () => {
     return (
-        <nav className="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm py-3">
+        <nav className="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm py-3 fixed-top">
             <div className="container">
 
                 {/* LOGO + TITULO */}
                 <a
                     className="navbar-brand d-flex align-items-center fw-bold"
-                    href="#"
+                    href="#inicio"
                 >
                     <img
                         src={logo}
@@ -41,25 +41,25 @@ const Navbar = () => {
                     <ul className="navbar-nav ms-auto text-center">
 
                         <li className="nav-item">
-                            <a className="nav-link active" href="#">
+                            <a className="nav-link active" href="#inicio">
                                 Inicio
                             </a>
                         </li>
 
                         <li className="nav-item">
-                            <a className="nav-link" href="#">
+                            <a className="nav-link" href="#cursos">
                                 Cursos
                             </a>
                         </li>
 
                         <li className="nav-item">
-                            <a className="nav-link" href="#">
+                            <a className="nav-link" href="#especializaciones">
                                 Especializaciones
                             </a>
                         </li>
 
                         <li className="nav-item">
-                            <a className="nav-link" href="#">
+                            <a className="nav-link" href="#contactos">
                                 Contactos
                             </a>
                         </li>
@@ -67,7 +67,7 @@ const Navbar = () => {
                         <li className="nav-item ms-lg-3 mt-2 mt-lg-0">
                             <a
                                 className="btn btn-primary px-4"
-                                href="#"
+                                href="#login"
                             >
                                 Login
                             </a>
