@@ -35,7 +35,12 @@ const AlumnoForm = ({ recargarAlumnos }) => {
 
             Object.keys(formulario).forEach((key) => {
 
-                formData.append(key, formulario[key]);
+                // Evitar enviar foto si es null
+                if (formulario[key] !== null) {
+
+                    formData.append(key, formulario[key]);
+
+                }
 
             });
 
